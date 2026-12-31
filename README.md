@@ -52,8 +52,10 @@ This repo demonstrates the endpoint-compliance control-plane primitive for Micro
 
 ## CLI
 
+This package is not published on npm. Clone the repository, then run `npm ci` and `npm run build` first.
+
 ```powershell
-npx intune-device-compliance <export.json> `
+node dist/cli.js <export.json> `
     --format json|markdown|summary `
     --now 2026-05-27T08:00:00Z `
     --stale-after-days 14 `
